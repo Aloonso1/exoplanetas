@@ -1,0 +1,6 @@
+# Ignorar el archivo de variables de entorno (contiene la API Key)
+.env
+
+# Ignorar la caché de Python
+__pycache__/
+*.pyc
